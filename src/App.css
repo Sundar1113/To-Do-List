@@ -1,0 +1,42 @@
+.container {
+  width: 420px;
+  margin: auto;
+  font-family: Arial;
+}
+
+.search-section input,
+.input-section input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.user-group {
+  margin-top: 20px;
+}
+
+.todo-list li {
+  list-style: none;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+}
+
+.no-task {
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
